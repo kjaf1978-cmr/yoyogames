@@ -1,0 +1,4 @@
+Arabic word list: "Blinkered dictionary: Arabic" by Tight Line LLC, https://github.com/blinkered/blinkered-dictionary-ar — file words.txt.
+Every word in it was found in three independent collections of text. The word list is dedicated to the public domain under CC0 1.0 Universal (see CC0-1.0.txt); the project's code is Apache-2.0 and is not used here.
+
+Modifications for YoYoGames: folded to the Arabic tile letters (short vowels and shadda removed; ة counted as ه, ى as ي, إ as أ, آ as ا); words of 2 to 15 tiles kept. Build script: blinkered.py in https://github.com/kjaf1978-cmr/yoyogames/tree/main/wordlists

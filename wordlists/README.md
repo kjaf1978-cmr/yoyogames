@@ -1,8 +1,8 @@
-# Word lists of the YoYoGames word game (version 1.0.0)
+# Word lists of the YoYoGames word game (version 1.0.1)
 
 These are the modified word lists built into the Android app YoYoGames, published here so that anyone can obtain them, as their licences require. They are data only; the app itself is not published here.
 
-Built-in automatic word checking in the word game (Crosswords) for Spanish, Portuguese (Brazil), Dutch, Swedish and Russian.
+Built-in automatic word checking in the word game (Crosswords) for Spanish, Portuguese (Brazil), Dutch, Swedish, Russian, Italian, Indonesian, Swahili and Arabic.
 French, English and German lists are unchanged from earlier versions.
 
 | Language | Source | Licence used | Words |
@@ -12,6 +12,10 @@ French, English and German lists are unchanged from earlier versions.
 | Dutch (`nl`) | OpenTaal (npm `dictionary-nl` 2.0.0) | BSD-3-Clause (offered BSD-3-Clause / CC BY 3.0) | 229,301 |
 | Swedish (`sv`) | Martin Lindhe, wordlist_swedish (https://github.com/martinlindhe/wordlist_swedish) | MIT | 335,638 |
 | Russian (`ru`) | Alexander I. Lebedev et al. (npm `dictionary-ru` 3.0.0) | BSD-3-Clause | 1,248,870 |
+| Italian (`it`) | Tight Line LLC, Blinkered dictionary: Italian (https://github.com/blinkered/blinkered-dictionary-it, `words.txt`) | CC0-1.0 (public domain) | 40,718 |
+| Indonesian (`id`) | Tight Line LLC, Blinkered dictionary: Indonesian (https://github.com/blinkered/blinkered-dictionary-id) | CC0-1.0 (public domain) | 34,348 |
+| Swahili (`sw`) | Tight Line LLC, Blinkered dictionary: Swahili (https://github.com/blinkered/blinkered-dictionary-sw) | CC0-1.0 (public domain) | 16,587 |
+| Arabic (`ar`) | Tight Line LLC, Blinkered dictionary: Arabic (https://github.com/blinkered/blinkered-dictionary-ar) | CC0-1.0 (public domain) | 335,761 |
 
 No list is used under the LGPL or GPL (since 5.3.1). Portuguese and the others are dual-licensed and are used
 under the non-copyleft option shown above.
@@ -33,8 +37,6 @@ under the non-copyleft option shown above.
 
 Compounds that hunspell accepts only through compounding rules (frequent in Dutch and Swedish) cannot be
 listed exhaustively, so in the app a word missing from these lists is not rejected: the other players decide
-(accept or challenge). Italian, Indonesian, Swahili and Arabic have no built-in list (the only Italian list
-with a clear licence is GPL-only); players check words and the computer opponent is unavailable unless a
-word list is imported.
+(accept or challenge). Italian, Indonesian, Swahili and Arabic come from the Blinkered dictionaries: each word was found in three independent collections of text. `blinkered.py` folds them to the tile letters (Arabic: short vowels and shadda removed; ة counted as ه, ى as ي, إ as أ, آ as ا).
 
 Full licence texts: `licenses/`. Questions: admin@net-apps.com.
