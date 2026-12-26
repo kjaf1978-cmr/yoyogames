@@ -51,13 +51,13 @@
 <h3>Jeu en ligne</h3>
 <p>Seulement si vous choisissez de jouer en ligne, les coups, les noms et avatars saisis et le code de la salle sont échangés avec les autres joueurs via des serveurs relais publics (par exemple broker.emqx.io, broker.hivemq.com ou test.mosquitto.org, ou un serveur que vous indiquez). Ces messages sont <b>chiffrés de bout en bout</b> (AES-GCM, clé dérivée du code de salle connu des seuls joueurs) : ni les exploitants des relais ni le développeur ne peuvent les lire. Comme tout serveur Internet, un relais voit techniquement l'adresse IP de l'appareil pendant la connexion ; les relais sont exploités par des tiers selon leurs propres règles. Le jeu en Wi-Fi par QR code relie directement les téléphones sur votre réseau local.</p>
 <h3>Lecteur de QR code</h3>
-<p>Pour rejoindre une partie en Wi-Fi, l'appli peut ouvrir le lecteur de codes des services Google Play. L'image de la caméra est traitée par les services Google Play sur l'appareil ; l'appli ne reçoit que le texte du code et ne demande pas l'autorisation caméra.</p>
+<p>Pour rejoindre une partie en Wi-Fi, l'appli peut lire un QR code. Sur Android, elle utilise le lecteur des services Google Play (sans autorisation caméra pour l'appli) ; sur iPhone/iPad, elle demande l'accès à la caméra et lit le code sur l'appareil. Les images ne sont jamais enregistrées ni envoyées ; seul le texte du code est conservé.</p>
 <h3>Lecture des coups à voix haute</h3>
 <p>Si vous activez la voix, le texte est prononcé par le moteur de synthèse vocale de votre téléphone.</p>
 <h3>Enfants</h3>
 <p>L'appli n'est pas conçue pour les enfants de moins de 13 ans. Elle ne collecte aucune donnée personnelle, de personne. Le jeu « Abbia » utilise uniquement des cauris virtuels : aucun argent réel ne peut être misé, gagné ou acheté.</p>
 <h3>Autorisations</h3>
-<p>Internet et état du réseau (jeu en ligne uniquement). Aucune autorisation de localisation, contacts, micro, caméra, stockage ou téléphone.</p>
+<p>Internet et état du réseau (jeu en ligne uniquement) ; sur iPhone/iPad aussi caméra (QR code uniquement) et réseau local (parties en Wi-Fi uniquement). Aucune autorisation de localisation, contacts, micro, stockage ou téléphone.</p>
 <h3>Modifications et contact</h3>
 <p>Toute modification sera publiée sur cette page avec une nouvelle date d'effet. Questions : <a href="mailto:admin@net-apps.com">admin@net-apps.com</a>.</p>
 </section>
@@ -70,13 +70,13 @@
 <h3>Online spielen</h3>
 <p>Nur wenn Sie online spielen, werden Züge, die eingegebenen Spielernamen und Avatare sowie der Raumcode über öffentliche Relay-Server (z. B. broker.emqx.io, broker.hivemq.com oder test.mosquitto.org oder einen selbst eingetragenen Server) mit den Mitspielern ausgetauscht. Diese Nachrichten sind <b>Ende-zu-Ende-verschlüsselt</b> (AES-GCM, Schlüssel aus dem nur den Spielern bekannten Raumcode), sodass weder die Relay-Betreiber noch der Entwickler sie lesen können. Wie jeder Internetserver sieht ein Relay während der Verbindung technisch die IP-Adresse des Geräts; die Relays werden von Dritten nach deren eigenen Regeln betrieben. Beim WLAN-Spiel per QR-Code verbinden sich die Handys direkt im lokalen Netz.</p>
 <h3>QR-Code-Scanner</h3>
-<p>Zum Beitreten einer WLAN-Partie kann die App den Code-Scanner der Google-Play-Dienste öffnen. Das Kamerabild wird von den Google-Play-Diensten auf dem Gerät verarbeitet; die App erhält nur den Text des Codes und fragt keine Kameraberechtigung an.</p>
+<p>Zum Beitreten einer WLAN-Partie kann die App einen QR-Code lesen. Unter Android nutzt sie den Scanner der Google-Play-Dienste (ohne Kameraberechtigung für die App); auf iPhone/iPad fragt sie nach Kamerazugriff und liest den Code auf dem Gerät. Bilder werden nie gespeichert oder gesendet; nur der Text des Codes wird verwendet.</p>
 <h3>Vorlesen der Züge</h3>
 <p>Wenn Sie die Sprachausgabe einschalten, liest die Sprachausgabe Ihres Handys den Text vor.</p>
 <h3>Kinder</h3>
 <p>Die App ist nicht für Kinder unter 13 Jahren gedacht. Sie erhebt von niemandem personenbezogene Daten. Das Spiel „Abbia“ verwendet nur virtuelle Kaurimuscheln: Echtgeld kann weder gesetzt noch gewonnen oder gekauft werden.</p>
 <h3>Berechtigungen</h3>
-<p>Internet und Netzwerkstatus (nur für Online-Partien). Keine Berechtigungen für Standort, Kontakte, Mikrofon, Kamera, Speicher oder Telefon.</p>
+<p>Internet und Netzwerkstatus (nur für Online-Partien); auf iPhone/iPad zusätzlich Kamera (nur QR-Code) und lokales Netzwerk (nur WLAN-Partien). Keine Berechtigungen für Standort, Kontakte, Mikrofon, Speicher oder Telefon.</p>
 <h3>Änderungen und Kontakt</h3>
 <p>Änderungen werden auf dieser Seite mit neuem Gültigkeitsdatum veröffentlicht. Fragen: <a href="mailto:admin@net-apps.com">admin@net-apps.com</a>.</p>
 </section>
