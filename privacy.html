@@ -21,8 +21,8 @@
 <body>
 <main>
 <h1>YoYoGames — Privacy policy</h1>
-<p class="sub">Effective date: 25 December 2026 · Applies to the YoYoGames app for Android (package <code>de.jules.yoyolexicroise</code>), version 1.0.0 and later.</p>
-<nav><a href="#en">English</a><a href="#fr">Français</a><a href="#de">Deutsch</a></nav>
+<p class="sub">Effective date: 25 December 2026 · Applies to the YoYoGames app for Android and iPhone/iPad (app ID <code>de.jules.yoyolexicroise</code>), version 1.0.0 and later.</p>
+<nav><a href="support.html">Support</a><a href="#en">English</a><a href="#fr">Français</a><a href="#de">Deutsch</a></nav>
 
 <section class="card" id="en">
 <h2>English</h2>
@@ -32,13 +32,13 @@
 <h3>Playing online</h3>
 <p>Only when you choose to play online, the moves, the player names and avatars you entered and the room code are exchanged with the other players through public relay servers (for example broker.emqx.io, broker.hivemq.com or test.mosquitto.org, or a server you enter yourself). These messages are <b>end-to-end encrypted</b> (AES-GCM, with a key derived from the room code that only the players know), so neither the relay operators nor the developer can read them. Like any internet server, a relay technically sees your device's IP address while you are connected; the relays are operated by third parties under their own policies. Playing over Wi-Fi with the QR code connects the phones directly on your local network.</p>
 <h3>QR code scanner</h3>
-<p>To join a Wi-Fi game, the app can open the Google Play services code scanner. The camera image is processed by Google Play services on your device; the app receives only the text of the scanned code and does not request camera permission.</p>
+<p>To join a Wi-Fi game, the app can scan a QR code. On Android this uses the Google Play services code scanner (the app itself has no camera permission); on iPhone/iPad the app asks for camera access and reads the code on the device. Images are never stored or sent anywhere; the app keeps only the text of the code.</p>
 <h3>Reading moves aloud</h3>
 <p>When you switch on voice, the text is spoken by your phone's own text-to-speech engine.</p>
 <h3>Children</h3>
 <p>The app is not designed for children under 13. It collects no personal information from anyone, including children. The game "Abbia" uses virtual cowries only: no real money can be bet, won or bought.</p>
 <h3>Permissions</h3>
-<p>Internet and network state (online play only). No location, contacts, microphone, camera, storage or phone permissions are requested.</p>
+<p>Internet and network state (online play only); on iPhone/iPad also camera (QR code only) and local network (Wi-Fi games only). No location, contacts, microphone, storage or phone permissions are requested.</p>
 <h3>Changes and contact</h3>
 <p>If this policy changes, the new version will be published on this page with a new effective date. Questions: <a href="mailto:admin@net-apps.com">admin@net-apps.com</a>.</p>
 </section>
