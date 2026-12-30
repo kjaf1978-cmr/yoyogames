@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>YoYoGames — Join a game</title>
+<style>
+  :root{ --bg:#1E3A2C; --tile:#F3E2B8; --ink:#2b2216; }
+  body{ margin:0; background:var(--bg); font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); }
+  main{ max-width:520px; margin:0 auto; padding:22px 18px; text-align:center; }
+  h1{ color:var(--tile); font-family:Georgia,serif; margin:8px 0 6px; }
+  .card{ background:var(--tile); border-radius:16px; padding:20px; margin:16px 0; box-shadow:0 3px 10px rgba(0,0,0,.25); }
+  .code{ font:700 1.8em/1.2 ui-monospace,Menlo,Consolas,monospace; letter-spacing:.12em; margin:8px 0; }
+  a.btn{ display:block; background:#b8862f; color:#fff; text-decoration:none; font-weight:700; border-radius:12px; padding:14px; margin:12px 0; }
+  a.btn.sec{ background:#5c4a2a; }
+  .small{ font-size:.85em; opacity:.85; }
+</style>
+</head>
+<body>
+<main>
+<h1>YoYoGames</h1>
+<div class="card">
+  <p id="t1">You are invited to an online game.</p>
+  <div class="code" id="code">—</div>
+  <a class="btn" id="open" href="#">Open in YoYoGames</a>
+  <a class="btn sec" id="play" href="https://play.google.com/store/apps/details?id=de.jules.yoyolexicroise">Get YoYoGames on Google Play</a>
+  <p class="small" id="t2">After installing, open the app: it joins this game by itself. You can also type the room code in Multiplayer → Online → Join.</p>
+  <p class="small" id="t3">iPhone and iPad version coming soon.</p>
+</div>
+<p class="small" style="color:#cfe3d6"><a style="color:#cfe3d6" href="privacy.html">Privacy policy</a></p>
+</main>
+<script>
+(function(){
+  /* the room code stays in the #fragment: it is never sent to this web server */
+  var h=(location.hash||"").replace(/^#/,""), m=/^([A-Za-z0-9]{8})(?:\.([a-z]+))?$/.exec(h.replace(/-/g,""));
+  var L=(navigator.language||"en").slice(0,2).toLowerCase();
+  var T={fr:["Tu es invité à une partie en ligne.","Ouvrir dans YoYoGames","Installer YoYoGames depuis Google Play","Après l'installation, ouvre l'appli : elle rejoint cette partie toute seule. Tu peux aussi taper le code dans Plusieurs joueurs → En ligne → Rejoindre.","Version iPhone et iPad bientôt disponible."],
+         de:["Du bist zu einem Online-Spiel eingeladen.","In YoYoGames öffnen","YoYoGames bei Google Play holen","Öffne nach der Installation die App: Sie tritt dem Spiel von selbst bei. Du kannst den Raumcode auch unter Mehrspieler → Online → Beitreten eingeben.","Version für iPhone und iPad folgt bald."]};
+  if(T[L]){ ["t1","open","play","t2","t3"].forEach(function(id,i){ document.getElementById(id).textContent=T[L][i]; }); document.documentElement.lang=L; }
+  var pkg="de.jules.yoyolexicroise", base="https://play.google.com/store/apps/details?id="+pkg;
+  if(!m){ document.getElementById("open").style.display="none"; return; }
+  var room=m[1].toUpperCase();
+  document.getElementById("code").textContent=room.slice(0,4)+"-"+room.slice(4);
+  var store=base+"&referrer="+encodeURIComponent("utm_source=invite&utm_medium=link&room="+room);
+  document.getElementById("play").href=store;
+  var android=/Android/i.test(navigator.userAgent);
+  var intent="intent://join/"+room+"#Intent;scheme=yoyogames;package="+pkg+";S.browser_fallback_url="+encodeURIComponent(store)+";end";
+  var open=document.getElementById("open"); open.href= android? intent : "yoyogames://join/"+room;
+  if(android){ setTimeout(function(){ location.href=intent; },300); }
+})();
+</script>
+</body>
+</html>
